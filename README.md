@@ -8,8 +8,8 @@
 
 ## Ссылки
 
-- [Опубликованный сайт] (https://juliaabakymova.github.io/groove-and-grain/)
-- [Дизайн-макет в Figma] (https://vk.ru/away.php?to=https%3A%2F%2Fwww.figma.com%2Fdesign%2FyFpMP1Tu3LQNcvgguJfxlD%2FUntitled%3Fnode-id%3D0-1%26t%3DfHsFtgJvSfx8wCrP-1&utf=1)
+- [Опубликованный сайт](https://juliaabakymova.github.io/groove-and-grain/)
+- [Дизайн-макет в Figma](https://vk.ru/away.php?to=https%3A%2F%2Fwww.figma.com%2Fdesign%2FyFpMP1Tu3LQNcvgguJfxlD%2FUntitled%3Fnode-id%3D0-1%26t%3DfHsFtgJvSfx8wCrP-1&utf=1)
 
 ---
 
